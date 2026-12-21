@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.panel.search",
+  "tag": "v0.4.2",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8594,
+      "sha256": "2d0307cb5acdb09bcfa1e025ce5b6f7a0547e6b8774da378b9d95fa86322be1c"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 225,
+      "sha256": "bb8bffcf0da74ef74018a2a5e832d87ae6f53124c1a2316793898fc74f50ccb8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2230,
+      "sha256": "8b5e7aaf6846f3309747ee4cdf32c0af638edb348a0d97eb7209381955944ce0"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3011,
+      "sha256": "120c55c63a3900570458126e6b9bc6b28fc820741b41bed376c984c941f77526"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 144,
+      "sha256": "091eb9d6ccd9cdd0c5e327b810ec6eaefe330102cffa72f0b0b1d4a9666d929c"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 2888,
+      "sha256": "688ea88def868e37d90d27f41090253572dd5b13661f2af3934a792fecc2955a"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 8933,
+      "sha256": "e6e720ecb45c2a7b7f54b90aa2d97de4bdfb86169fae648f6487aae14818e5c8"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "d7541926520cd5fd5d94cbd07b5085b040a2a8489fba4a6b33664a2892c91c0f.json",
+      "bytes": 27049,
+      "sha256": "d7541926520cd5fd5d94cbd07b5085b040a2a8489fba4a6b33664a2892c91c0f"
+    },
+    {
+      "path": "tenko.panel.search-0.4.2.tar.gz",
+      "bytes": 70638,
+      "sha256": "3c6b1febbecf939942ebfa60fed01f2b9abe07bb2773de60f47db6a724d82871"
+    }
+  ]
+}

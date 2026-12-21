@@ -1,0 +1,121 @@
+{
+  "id": "tenko.panel.search",
+  "name": "Vault Search layouts",
+  "version": "0.4.2",
+  "description": "Arrange the Vault Search results. Choose how hits are grouped, which details show and in what order, where the status line sits and Open's caption and icon. Appearance Row Height sets the height of every row. Tenko runs every search and opens each hit.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "search"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Vault Search layouts",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "work",
+          "options": [
+            {
+              "value": "work",
+              "label": "Everyday"
+            },
+            {
+              "value": "notes",
+              "label": "Notes and canvases"
+            },
+            {
+              "value": "code",
+              "label": "Source files"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "type": "select",
+          "label": "First shortcut",
+          "default": "layout",
+          "options": [
+            {
+              "value": "layout",
+              "label": "Follow the layout"
+            },
+            {
+              "value": "names",
+              "label": "Names"
+            },
+            {
+              "value": "notes",
+              "label": "Notes"
+            },
+            {
+              "value": "boards",
+              "label": "Canvases"
+            },
+            {
+              "value": "documents",
+              "label": "Notes and canvases"
+            },
+            {
+              "value": "content",
+              "label": "Text content"
+            }
+          ]
+        },
+        {
+          "id": "toolbar",
+          "type": "select",
+          "label": "Toolbar",
+          "default": "full",
+          "options": [
+            {
+              "value": "full",
+              "label": "All shortcuts in the layout"
+            },
+            {
+              "value": "compact",
+              "label": "First two shortcuts"
+            },
+            {
+              "value": "system",
+              "label": "Tenko labels and icons"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "vault-search",
+      "description": "Search the vault for files or content and review matching results and their locations.",
+      "keywords": [
+        "vault search",
+        "search files",
+        "find files",
+        "search vault",
+        "search results",
+        "search file contents"
+      ],
+      "domains": [
+        "vault",
+        "navigation"
+      ]
+    }
+  }
+}
