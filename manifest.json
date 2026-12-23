@@ -1,9 +1,24 @@
 {
   "id": "tenko.panel.search",
   "name": "Vault Search layouts",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Arrange the Vault Search results. Choose how hits are grouped, which details show and in what order, where the status line sits and Open's caption and icon. Appearance Row Height sets the height of every row. Tenko runs every search and opens each hit.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault",
+      "index"
+    ],
+    "optional": [
+      "metadata"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
